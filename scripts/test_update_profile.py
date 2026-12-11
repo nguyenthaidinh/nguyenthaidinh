@@ -2,7 +2,7 @@ import unittest
 from datetime import datetime, timezone
 import xml.etree.ElementTree as ET
 
-from update_profile import collect_public, collect_verified, date_label, language_segments, render_languages
+from update_profile import calendar_year_start, collect_public, collect_verified, date_label, language_segments, render_languages, render_stats
 
 
 class ProfileStatsTests(unittest.TestCase):
@@ -57,6 +57,39 @@ class ProfileStatsTests(unittest.TestCase):
 
     def test_dates_use_vietnam_timezone(self):
         self.assertEqual(date_label('2026-12-10T20:00:00+00:00'), '11/12/2026')
+
+    def test_year_starts_at_january_first_in_vietnam(self):
+        now = datetime(2026, 12, 11, 10, tzinfo=timezone.utc)
+        self.assertEqual(calendar_year_start(now).isoformat(), '2026-01-01T00:00:00+07:00')
+
+    def test_year_rollover_follows_vietnam_midnight(self):
+        before = datetime(2026, 12, 31, 16, 59, tzinfo=timezone.utc)
+        after = datetime(2026, 12, 31, 17, 0, tzinfo=timezone.utc)
+        self.assertEqual(calendar_year_start(before).year, 2026)
+        self.assertEqual(calendar_year_start(after).year, 2027)
+
+    def test_verified_query_uses_calendar_year_and_card_displays_it(self):
+        class API:
+            def get(self, path, payload=None):
+                if path == '/user':
+                    return {'login': 'lio', 'owned_private_repos': 22}
+                self.payload = payload
+                return {'data': {'user': {'repositories': {'totalCount': 22},
+                         'contributionsCollection': {'totalCommitContributions': 501,
+                           'contributionCalendar': {'totalContributions': 535}}}}}
+
+        api = API()
+        now = datetime(2026, 12, 11, 10, tzinfo=timezone.utc)
+        verified = collect_verified(api, 'lio', now)
+        self.assertEqual(api.payload['variables']['from'], '2026-01-01T00:00:00+07:00')
+        self.assertEqual(verified['year'], 2026)
+        data = {'public': {'repos': 23, 'updated_at': now.isoformat()}, 'verified': verified}
+        for mobile in (False, True):
+            card = render_stats(data, mobile)
+            ET.fromstring(card)
+            self.assertIn('Commit năm 2026', card)
+            self.assertIn('01/01 – 11/12/2026', card)
+            self.assertNotIn('365 ngày', card)
 
 
 if __name__ == '__main__':

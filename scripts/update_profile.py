@@ -1,4 +1,4 @@
-"""Refresh aggregate profile cards manually, without exporting private repo metadata."""
+"""Refresh aggregate profile cards without exporting private repo metadata."""
 
 import argparse
 from collections import Counter
@@ -13,6 +13,7 @@ import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / '.github/profile-stats.json'
+VIETNAM = timezone(timedelta(hours=7))
 COLORS = {'JavaScript': '#f1e05a', 'TypeScript': '#60a5fa', 'Python': '#67e8f9',
           'PHP': '#b4a7ff', 'C++': '#f38ba8', 'C#': '#8bd49c',
           'Dart': '#38bdf8', 'HTML': '#fb923c', 'Khác': '#94a3b8'}
@@ -53,11 +54,15 @@ def collect_public(api, owner, timestamp):
             'language_repos': sum(languages.values()), 'languages': dict(languages)}
 
 
+def calendar_year_start(now):
+    return datetime(now.astimezone(VIETNAM).year, 1, 1, tzinfo=VIETNAM)
+
+
 def collect_verified(api, owner, now):
     user = api.get('/user')
     if user['login'].lower() != owner.lower():
         raise ValueError('Authenticated account must match profile owner')
-    start = now - timedelta(days=365)
+    start = calendar_year_start(now)
     query = '''query($login:String!,$from:DateTime!,$to:DateTime!){
       user(login:$login){
         repositories(privacy:PRIVATE,ownerAffiliations:OWNER){totalCount}
@@ -78,13 +83,13 @@ def collect_verified(api, owner, now):
         raise ValueError('Private repository scope is incomplete; preserving previous snapshot')
     activity = data['contributionsCollection']
     return {'private_repos': private, 'commits': activity['totalCommitContributions'],
+            'year': start.year, 'period': 'calendar-year',
             'contributions': activity['contributionCalendar']['totalContributions'],
             'from': start.isoformat(), 'to': now.isoformat(), 'verified_at': now.isoformat()}
 
 
 def date_label(value):
-    return datetime.fromisoformat(value.replace('Z', '+00:00')).astimezone(
-        timezone(timedelta(hours=7))).strftime('%d/%m/%Y')
+    return datetime.fromisoformat(value.replace('Z', '+00:00')).astimezone(VIETNAM).strftime('%d/%m/%Y')
 
 
 def text(x, y, value, size=18, fill='#a8b7cb', extra=''):
@@ -106,7 +111,8 @@ def render_stats(data, mobile=False):
     values = [(pub['repos'] + verified['private_repos'], 'Tổng repository', 'Thuộc tài khoản'),
               (pub['repos'], 'Public repos', 'Xác minh ' + updated),
               (verified['private_repos'], 'Private repos', 'Xác minh ' + checked),
-              (verified['commits'], 'Commit contributions', '365 ngày · đến ' + checked)]
+              (verified['commits'], 'Commit năm ' + str(verified['year']),
+               '01/01 – ' + checked)]
     content = text(36, 44, 'GITHUB / AT A GLANCE', 14, '#67e8f9', 'letter-spacing="2"')
     content += text(36, 82, 'Từng dự án, từng bước tiến.', 28, '#f1f5f9', 'font-weight="700"')
     for index, (value, label, note) in enumerate(values):
@@ -193,9 +199,11 @@ def main():
             if not token:
                 raise ValueError('No account credential available')
         now = datetime.now(timezone.utc)
-        data['public'] = collect_public(GitHub(token), data['owner'], now.isoformat())
+        data['public'] = collect_public(GitHub(token or os.environ.get('GITHUB_TOKEN')), data['owner'], now.isoformat())
         if token:
             data['verified'] = collect_verified(GitHub(token), data['owner'], now)
+        elif os.environ.get('GITHUB_ACTIONS') == 'true':
+            print('::warning::PROFILE_STATS_TOKEN is missing. Public data refreshed; private totals and yearly commits retain their last verified date.')
     write_outputs(data)
     print('Updated aggregate cards. No private repository names or credentials are exported.')
 

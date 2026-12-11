@@ -44,7 +44,7 @@ Mình thích tìm hiểu cách một hệ thống vận hành và tự tay biế
 <a href="https://github.com/nguyenthaidinh?tab=repositories">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
-    <img src="./assets/stats.svg" width="100%" alt="Thống kê GitHub: tổng repository, repo public, repo private và commit contributions trong 365 ngày. Các số có ngày xác minh trên card.">
+    <img src="./assets/stats.svg" width="100%" alt="Thống kê GitHub: tổng repository, repo public, repo private và số commit trong năm ghi trên card, tính từ ngày 01/01 đến ngày xác minh.">
   </picture>
 </a>
 
@@ -60,9 +60,9 @@ Mình thích tìm hiểu cách một hệ thống vận hành và tự tay biế
 
 - **Repository** là kho mã nguồn thuộc tài khoản; số repository có thể khác số sản phẩm trên portfolio.
 - **Private** chỉ hiển thị số tổng, không công khai tên hay nội dung repo riêng tư.
-- **Commit contributions** là commit được GitHub ghi nhận trong **365 ngày kết thúc tại ngày xác minh**, không phải tổng contributions hay tổng commit từ trước đến nay.
+- **Commit năm YYYY** là commit được GitHub ghi nhận **từ 01/01 của năm ghi trên card đến ngày cập nhật**, theo giờ Việt Nam. Khi sang năm mới, kỳ thống kê bắt đầu lại từ 01/01.
 - **Ngôn ngữ** được tính theo số repo public có ngôn ngữ đó là ngôn ngữ chính; không tính fork hoặc repo chưa nhận diện ngôn ngữ. Tỷ lệ không thể hiện mức độ thành thạo.
-- Số liệu là **bản đã xác minh có ngày trên card**, cập nhật thủ công khi làm mới profile.
+- Workflow làm mới số liệu **mỗi ngày khoảng 07:23 giờ Việt Nam**. Mỗi số có ngày xác minh trên card; dữ liệu cần quyền đọc tài khoản sẽ giữ ngày cũ nếu chưa có quyền truy cập.
 
 </details>
 

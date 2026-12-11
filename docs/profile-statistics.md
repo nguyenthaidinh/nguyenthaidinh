@@ -1,12 +1,22 @@
 # Dữ liệu thống kê profile
 
-Các card SVG là bản số liệu có ngày xác minh, được tạo tại repo. Không có workflow chạy định kỳ hoặc quyền ghi tự động.
+Các card SVG có ngày xác minh, được tạo tại repo. Workflow `Update profile statistics` chạy mỗi ngày khoảng **07:23 giờ Việt Nam** (00:23 UTC); GitHub có thể chạy trễ. Workflow có quyền cập nhật và đẩy riêng các file số liệu và card lên `main`. Cũng có thể chạy bằng nút **Run workflow** trong tab Actions.
 
 - **Tổng repository** = repo public + repo private thuộc tài khoản. Repository không đồng nghĩa với một sản phẩm hoàn chỉnh.
 - **Public repos**: `public_repos` từ GitHub REST API; bao gồm fork nếu có.
 - **Private repos**: `owned_private_repos`, đối chiếu với GraphQL `repositories(privacy: PRIVATE, ownerAffiliations: OWNER).totalCount`. Chỉ công khai số tổng.
-- **Commit contributions**: `totalCommitContributions` trong cửa sổ 365 ngày kết thúc tại ngày xác minh. Đây là commit được GitHub tính vào đóng góp, không phải tổng commit trên mọi nhánh hoặc tổng contributions.
+- **Commit năm YYYY**: `totalCommitContributions` từ **00:00 ngày 01/01 của năm hiện tại theo giờ Việt Nam** đến lúc cập nhật. Năm tự chuyển sau giao thừa Việt Nam. Đây là commit được GitHub tính vào đóng góp, không phải tổng commit trên mọi nhánh hoặc tổng contributions. Tên card và khoảng ngày luôn cho biết kỳ thống kê thực tế.
 - **Ngôn ngữ hay dùng**: số repo public mà GitHub nhận diện ngôn ngữ đó là ngôn ngữ chính. Bỏ qua fork và repo chưa nhận diện được ngôn ngữ. Tỷ lệ không biểu thị trình độ hoặc tỷ lệ dòng code; không truy cập mã nguồn private.
+
+## Quyền đọc cho workflow
+
+`GITHUB_TOKEN` có sẵn dùng để đọc dữ liệu công khai và đẩy card lên repo này. Token đó không có quyền xem đầy đủ số liệu riêng tư của tài khoản.
+
+Để tự cập nhật cả repo private và commit trong năm, thêm repository secret **`PROFILE_STATS_TOKEN`** tại [Settings → Secrets and variables → Actions](https://github.com/nguyenthaidinh/nguyenthaidinh/settings/secrets/actions). Dùng token của đúng chủ tài khoản, có quyền đọc thông tin tài khoản và metadata cần thiết của toàn bộ repo thuộc tài khoản. Script đối chiếu số private giữa REST và GraphQL trước khi xuất dữ liệu.
+
+Nếu thiếu secret, workflow vẫn cập nhật repo public và ngôn ngữ, đồng thời ghi cảnh báo trong Actions; số private và commit giữ nguyên bản xác minh cùng ngày cũ. Không thay bằng số 0 hoặc đánh dấu là vừa xác minh.
+
+Token chỉ được dùng trong bước đọc API, không dùng để push. Push sử dụng `GITHUB_TOKEN` với quyền `contents: write` ở riêng job cập nhật. Workflow không chạy trên pull request từ bên ngoài; các action được ghim theo commit.
 
 ## Cập nhật thủ công
 

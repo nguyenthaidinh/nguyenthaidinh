@@ -2,14 +2,14 @@
   "owner": "nguyenthaidinh",
   "public": {
     "repos": 23,
-    "updated_at": "2026-12-11T09:59:01.311093+00:00",
-    "language_repos": 20,
+    "updated_at": "2026-12-11T10:20:00.241824+00:00",
+    "language_repos": 21,
     "languages": {
       "Dart": 1,
       "PHP": 3,
       "TypeScript": 3,
       "JavaScript": 6,
-      "Python": 3,
+      "Python": 4,
       "HTML": 1,
       "C++": 2,
       "C#": 1
@@ -17,10 +17,12 @@
   },
   "verified": {
     "private_repos": 22,
-    "commits": 559,
-    "contributions": 596,
-    "from": "2025-12-11T09:59:01.311093+00:00",
-    "to": "2026-12-11T09:59:01.311093+00:00",
-    "verified_at": "2026-12-11T09:59:01.311093+00:00"
+    "commits": 550,
+    "year": 2026,
+    "period": "calendar-year",
+    "contributions": 585,
+    "from": "2026-01-01T00:00:00+07:00",
+    "to": "2026-12-11T10:20:00.241824+00:00",
+    "verified_at": "2026-12-11T10:20:00.241824+00:00"
   }
 }
