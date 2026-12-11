@@ -152,14 +152,11 @@ Các sản phẩm nhỏ, hướng đến nhu cầu sử dụng hằng ngày:
 </a>
 
 <p align="center">
-  <a href="https://liotnu.com"><img src="./assets/contact-portfolio.svg" width="300" height="96" alt="Portfolio — liotnu.com"></a>
-  <a href="mailto:ntdinh16124@gmail.com"><img src="./assets/contact-gmail.svg" width="300" height="96" alt="Gmail — ntdinh16124@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/imlio"><img src="./assets/contact-linkedin.svg" width="300" height="96" alt="LinkedIn — linkedin.com/in/imlio"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.facebook.com/ntdinh24/"><img src="./assets/facebook.svg" height="48" alt="Kết nối Facebook — Nguyễn Thái Đình"></a>
-  <a href="https://zalo.me/0394832856"><img src="./assets/zalo.svg" height="48" alt="Nhắn tin Zalo — 0394832856"></a>
+  <a href="https://liotnu.com" title="Portfolio — liotnu.com"><picture><source media="(max-width: 1280px)" srcset="./assets/contact-portfolio-icon.svg"><img src="./assets/portfolio.svg" height="48" alt="Portfolio — liotnu.com"></picture></a>
+  <a href="mailto:ntdinh16124@gmail.com" title="Gmail — ntdinh16124@gmail.com"><picture><source media="(max-width: 1280px)" srcset="./assets/contact-gmail-icon.svg"><img src="./assets/email.svg" height="48" alt="Gmail — ntdinh16124@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/imlio" title="LinkedIn — linkedin.com/in/imlio"><picture><source media="(max-width: 1280px)" srcset="./assets/contact-linkedin-icon.svg"><img src="./assets/linkedin.svg" height="48" alt="LinkedIn — linkedin.com/in/imlio"></picture></a>
+  <a href="https://www.facebook.com/ntdinh24/" title="Facebook — Nguyễn Thái Đình"><picture><source media="(max-width: 1280px)" srcset="./assets/contact-facebook-icon.svg"><img src="./assets/facebook.svg" height="48" alt="Facebook — Nguyễn Thái Đình"></picture></a>
+  <a href="https://zalo.me/0394832856" title="Zalo — 0394832856"><picture><source media="(max-width: 1280px)" srcset="./assets/contact-zalo-icon.svg"><img src="./assets/zalo.svg" height="48" alt="Zalo — 0394832856"></picture></a>
 </p>
 
 <br>
