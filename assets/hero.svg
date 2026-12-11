@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" role="img" aria-labelledby="title desc">
+<title id="title">Nguyễn Thái Đình — Lio | AI &amp; Fullstack Developer</title>
+<desc id="desc">Xây dựng từ ý tưởng. Hoàn thiện qua từng dòng code. AI, RAG, Backend, Fullstack.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1425"/><stop offset="1" stop-color="#101e30"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#67e8f9"/><stop offset="1" stop-color="#a5b4fc"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#155e75" stop-opacity=".38"/><stop offset="1" stop-color="#155e75" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94a3b8" stroke-opacity=".045"/></pattern>
+</defs>
+<rect x="1" y="1" width="1198" height="438" rx="24" fill="url(#bg)" stroke="#26374c"/>
+<rect x="1" y="1" width="1198" height="438" rx="24" fill="url(#grid)"/>
+<ellipse cx="1000" cy="200" rx="360" ry="310" fill="url(#glow)"/>
+<path d="M56 1H300" stroke="url(#accent)" stroke-width="3"/>
+<g font-family="'Segoe UI',Arial,sans-serif">
+<g font-family="Consolas,monospace" font-size="12" letter-spacing="2"><text x="56" y="53" fill="#7dd3fc">NGUYENTHAIDINH</text><text x="228" y="53" fill="#64748b">/ GITHUB PROFILE</text></g>
+<text x="56" y="119" font-size="22" fill="#94a3b8">Xin chào, mình là</text>
+<text x="52" y="190" font-size="60" font-weight="700" letter-spacing="-2" fill="#f1f5f9">Nguyễn Thái Đình<tspan fill="#67e8f9">.</tspan></text>
+<text x="56" y="231" font-size="23" fill="url(#accent)" font-weight="600">Lio · AI &amp; Fullstack Developer</text>
+<text x="56" y="281" font-size="18" fill="#a8b7cb">Xây dựng từ ý tưởng.</text>
+<text x="56" y="309" font-size="18" fill="#a8b7cb">Hoàn thiện qua từng dòng code.</text>
+<g font-size="12" font-weight="600" letter-spacing="1">
+<rect x="56" y="350" width="93" height="32" rx="8" fill="#153344" stroke="#265569"/><text x="75" y="371" fill="#a5f3fc">AI / RAG</text>
+<rect x="160" y="350" width="110" height="32" rx="8" fill="#172a40" stroke="#2b405a"/><text x="179" y="371" fill="#cbd5e1">BACKEND</text>
+<rect x="281" y="350" width="123" height="32" rx="8" fill="#172a40" stroke="#2b405a"/><text x="299" y="371" fill="#cbd5e1">FULLSTACK</text>
+</g>
+<g transform="translate(942 214)">
+<circle r="132" fill="none" stroke="#294155"/>
+<circle r="102" fill="none" stroke="#294155" stroke-dasharray="3 9"/>
+<path d="M-90-96A132 132 0 0 1 124-45M-125 43A132 132 0 0 0 82 104" fill="none" stroke="#67e8f9" stroke-width="2" opacity=".7"/>
+<path d="M0-132V-57M-114 66L-50 29M114 66L50 29" stroke="#35576d"/>
+<rect x="-59" y="-59" width="118" height="118" rx="30" fill="#122c3c" stroke="#3b7285" transform="rotate(-8)"/>
+<text y="13" text-anchor="middle" font-size="38" font-weight="700" fill="#cffafe" letter-spacing="-2">Lio<tspan fill="#67e8f9">.</tspan></text>
+<circle cy="-132" r="6" fill="#67e8f9"/><circle cx="-114" cy="66" r="6" fill="#a5b4fc"/><circle cx="114" cy="66" r="6" fill="#67e8f9"/>
+<g font-family="Consolas,monospace" font-size="11" letter-spacing="2" fill="#94a3b8"><text y="-157" text-anchor="middle">LEARN</text><text x="-114" y="96" text-anchor="middle">BUILD</text><text x="114" y="96" text-anchor="middle">REFINE</text></g>
+</g>
+<path d="M56 408H1144" stroke="#26374c"/>
+<g font-family="Consolas,monospace" font-size="10" letter-spacing="1.6" fill="#71869e"><text x="56" y="427">CURIOUS MIND. PRACTICAL SOLUTIONS.</text><text x="1144" y="427" text-anchor="end">LIOTNU.COM</text></g>
+</g></svg>
