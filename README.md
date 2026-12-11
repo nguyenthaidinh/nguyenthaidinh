@@ -6,11 +6,11 @@
 </a>
 
 <p align="center">
-  <a href="https://liotnu.com"><img src="./assets/portfolio.svg" alt="Xem portfolio tại liotnu.com" height="40"></a>
-  <a href="mailto:ntdinh16124@gmail.com"><img src="./assets/email.svg" alt="Gửi email cho Lio" height="40"></a>
-  <a href="https://www.linkedin.com/in/imlio"><img src="./assets/linkedin.svg" alt="Kết nối LinkedIn" height="40"></a>
-  <a href="https://www.facebook.com/ntdinh24/"><img src="./assets/facebook.svg" alt="Kết nối Facebook" height="40"></a>
-  <a href="https://zalo.me/0394832856"><img src="./assets/zalo.svg" alt="Nhắn tin qua Zalo" height="40"></a>
+  <a href="https://liotnu.com"><img src="./assets/portfolio.svg" alt="Xem portfolio tại liotnu.com" height="48"></a>
+  <a href="mailto:ntdinh16124@gmail.com"><img src="./assets/email.svg" alt="Gửi email cho Lio" height="48"></a>
+  <a href="https://www.linkedin.com/in/imlio"><img src="./assets/linkedin.svg" alt="Kết nối LinkedIn" height="48"></a>
+  <a href="https://www.facebook.com/ntdinh24/"><img src="./assets/facebook.svg" alt="Kết nối Facebook" height="48"></a>
+  <a href="https://zalo.me/0394832856"><img src="./assets/zalo.svg" alt="Nhắn tin qua Zalo" height="48"></a>
 </p>
 
 <p align="center">
@@ -144,9 +144,23 @@ Các sản phẩm nhỏ, hướng đến nhu cầu sử dụng hằng ngày:
 
 ## Cùng kết nối
 
-Mình luôn sẵn sàng học hỏi, trao đổi ý tưởng và đồng hành trong các dự án **web, backend hoặc AI ứng dụng**. Nếu bạn có một bài toán thú vị hay một cơ hội phù hợp, hãy gửi mình lời nhắn.
+<a href="mailto:ntdinh16124@gmail.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/contact-banner-mobile.svg">
+    <img src="./assets/contact-banner.svg" width="100%" alt="Cùng tạo nên điều hữu ích. Trao đổi dự án web, backend hoặc AI ứng dụng — gửi lời nhắn cho Lio.">
+  </picture>
+</a>
 
-**[liotnu.com](https://liotnu.com)** &nbsp; / &nbsp; **[ntdinh16124@gmail.com](mailto:ntdinh16124@gmail.com)** &nbsp; / &nbsp; **[LinkedIn](https://www.linkedin.com/in/imlio)**
+<p align="center">
+  <a href="https://liotnu.com"><img src="./assets/contact-portfolio.svg" width="300" height="96" alt="Portfolio — liotnu.com"></a>
+  <a href="mailto:ntdinh16124@gmail.com"><img src="./assets/contact-gmail.svg" width="300" height="96" alt="Gmail — ntdinh16124@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/imlio"><img src="./assets/contact-linkedin.svg" width="300" height="96" alt="LinkedIn — linkedin.com/in/imlio"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.facebook.com/ntdinh24/"><img src="./assets/facebook.svg" height="48" alt="Kết nối Facebook — Nguyễn Thái Đình"></a>
+  <a href="https://zalo.me/0394832856"><img src="./assets/zalo.svg" height="48" alt="Nhắn tin Zalo — 0394832856"></a>
+</p>
 
 <br>
 
