@@ -1,0 +1,26 @@
+{
+  "owner": "nguyenthaidinh",
+  "public": {
+    "repos": 23,
+    "updated_at": "2026-12-11T09:59:01.311093+00:00",
+    "language_repos": 20,
+    "languages": {
+      "Dart": 1,
+      "PHP": 3,
+      "TypeScript": 3,
+      "JavaScript": 6,
+      "Python": 3,
+      "HTML": 1,
+      "C++": 2,
+      "C#": 1
+    }
+  },
+  "verified": {
+    "private_repos": 22,
+    "commits": 559,
+    "contributions": 596,
+    "from": "2025-12-11T09:59:01.311093+00:00",
+    "to": "2026-12-11T09:59:01.311093+00:00",
+    "verified_at": "2026-12-11T09:59:01.311093+00:00"
+  }
+}

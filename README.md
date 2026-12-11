@@ -28,6 +28,44 @@ Mình thích tìm hiểu cách một hệ thống vận hành và tự tay biế
 - **Trải nghiệm:** tham gia nhóm phát triển **EduLoop AI**, dự án đạt **Giải Ba cuộc thi AI for Life 2026 Đắk Lắk**.
 - **Sẵn sàng kết nối:** cơ hội thực tập, hợp tác dự án và trao đổi về công nghệ.
 
+## Portfolio của mình
+
+<a href="https://liotnu.com">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/portfolio-feature-mobile.svg">
+    <img src="./assets/portfolio-feature.svg" width="100%" alt="Khám phá portfolio của Lio tại liotnu.com: 8 dự án, sản phẩm thực tế và hành trình học tập.">
+  </picture>
+</a>
+
+**[Ghé thăm liotnu.com →](https://liotnu.com)** · [Tất cả dự án](https://liotnu.com/projects) · [Trao đổi hợp tác](https://liotnu.com/contact)
+
+## Dấu ấn trên GitHub
+
+<a href="https://github.com/nguyenthaidinh?tab=repositories">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/stats-mobile.svg">
+    <img src="./assets/stats.svg" width="100%" alt="Thống kê GitHub: tổng repository, repo public, repo private và commit contributions trong 365 ngày. Các số có ngày xác minh trên card.">
+  </picture>
+</a>
+
+<br>
+
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/languages-mobile.svg">
+  <img src="./assets/languages.svg" width="100%" alt="Ngôn ngữ hay dùng, tính theo ngôn ngữ chính của các repository public, không tính fork.">
+</picture>
+
+<details>
+<summary>Cách đọc các con số</summary>
+
+- **Repository** là kho mã nguồn thuộc tài khoản; số repository có thể khác số sản phẩm trên portfolio.
+- **Private** chỉ hiển thị số tổng, không công khai tên hay nội dung repo riêng tư.
+- **Commit contributions** là commit được GitHub ghi nhận trong **365 ngày kết thúc tại ngày xác minh**, không phải tổng contributions hay tổng commit từ trước đến nay.
+- **Ngôn ngữ** được tính theo số repo public có ngôn ngữ đó là ngôn ngữ chính; không tính fork hoặc repo chưa nhận diện ngôn ngữ. Tỷ lệ không thể hiện mức độ thành thạo.
+- Số liệu là **bản đã xác minh có ngày trên card**, cập nhật thủ công khi làm mới profile.
+
+</details>
+
 ## Công nghệ mình sử dụng
 
 | Lĩnh vực | Công nghệ & hướng thực hành |
